@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.206",
-    "releaseDate":  "2026-12-04T15:55:14Z",
+    "version":  "0.3.207",
+    "releaseDate":  "2026-12-04T17:36:04Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.206-windows-x64.zip",
-    "sha256":  "b55edb626150983a6ace33cb027f40c539f8a092e90664bf6a9beb9715b58225",
-    "releaseNotes":  "Choose and change the cloud save template and GAMETITLE from Game settings, check this PC for save files, then sync the choice to the server."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.207-windows-x64.zip",
+    "sha256":  "a45fc65adb45c48f13c3fa381d4a5e5b1a1d21ea2fa364df2d9ea0ddb421e346",
+    "releaseNotes":  "Detect save location: follow the files a game writes while you play (with administrator permission, or by watching the usual save folders) and apply the matching cloud save template and GAMETITLE."
 }
