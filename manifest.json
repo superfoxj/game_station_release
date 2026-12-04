@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.205",
-    "releaseDate":  "2026-11-21T04:06:16Z",
+    "version":  "0.3.206",
+    "releaseDate":  "2026-12-04T15:55:14Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.205-windows-x64.zip",
-    "sha256":  "b4153fea89a980152b8c8ae1a93bb4064f39126bc01a2ec1a3f8a4ddb9c7601f",
-    "releaseNotes":  "Support Selected COPY (regex) installation mode, including empty source pattern for games referencing external files."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.206-windows-x64.zip",
+    "sha256":  "b55edb626150983a6ace33cb027f40c539f8a092e90664bf6a9beb9715b58225",
+    "releaseNotes":  "Choose and change the cloud save template and GAMETITLE from Game settings, check this PC for save files, then sync the choice to the server."
 }
