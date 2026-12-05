@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.212",
-    "releaseDate":  "2026-12-05T05:20:10Z",
+    "version":  "0.3.213",
+    "releaseDate":  "2026-12-05T08:56:34Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.212-windows-x64.zip",
-    "sha256":  "185e45d2deee2c4f5b596528f66ffda7af5f53f49fa15eb4f540dc6858720ecc",
-    "releaseNotes":  "Game settings: after choosing a cloud save template the PC is checked automatically, so Confirm and sync to server enables without a separate step; a hint explains why it is disabled."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.213-windows-x64.zip",
+    "sha256":  "d4ca8a56b6a76ac4b5252872a49e62a9f0aa204b4855b6158bec23b799de1339",
+    "releaseNotes":  "Fixed cloud save sync failing with \u0027cloud save path is invalid\u0027 when the save folder does not exist yet on this PC; the folder is now created on the first download."
 }
