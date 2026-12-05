@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.208",
-    "releaseDate":  "2026-12-05T01:49:34Z",
+    "version":  "0.3.209",
+    "releaseDate":  "2026-12-05T04:00:47Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.208-windows-x64.zip",
-    "sha256":  "378c3eb064a2e5e74bf2f5f883793e872ef69458ac33e2c199f62b9d2cddedb6",
-    "releaseNotes":  "Detect save location now starts the game for you, and explains when the game must be installed first."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.209-windows-x64.zip",
+    "sha256":  "28c1630303f100757e07f27f5d038bc1f4d4fdb2c24b9e43b6875fdce625ce3f",
+    "releaseNotes":  "Cloud saves are now synchronized right after a game is installed, so you no longer need to launch the game once first."
 }
