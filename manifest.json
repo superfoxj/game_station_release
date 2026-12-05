@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.210",
-    "releaseDate":  "2026-12-05T04:21:52Z",
+    "version":  "0.3.211",
+    "releaseDate":  "2026-12-05T05:00:16Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.210-windows-x64.zip",
-    "sha256":  "6bddbb5a7bb619037c763a2b76e463234106f9f965b75fb8314baa28098f8c1a",
-    "releaseNotes":  "Fixed moving a game between libraries failing with \"Invalid Signature\" on folders that Windows cannot list the default way."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.211-windows-x64.zip",
+    "sha256":  "7acd3c2f33ad21dcb175a40bf58adb2760dce92c7f3a5f0dda23ca13224269dc",
+    "releaseNotes":  "Cloud save path templates can now start with shell:Personal, shell:SavedGames, shell:Local AppData and similar folder names, which follow relocated Windows folders."
 }
