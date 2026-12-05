@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.207",
-    "releaseDate":  "2026-12-04T17:36:04Z",
+    "version":  "0.3.208",
+    "releaseDate":  "2026-12-05T01:49:34Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.207-windows-x64.zip",
-    "sha256":  "a45fc65adb45c48f13c3fa381d4a5e5b1a1d21ea2fa364df2d9ea0ddb421e346",
-    "releaseNotes":  "Detect save location: follow the files a game writes while you play (with administrator permission, or by watching the usual save folders) and apply the matching cloud save template and GAMETITLE."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.208-windows-x64.zip",
+    "sha256":  "378c3eb064a2e5e74bf2f5f883793e872ef69458ac33e2c199f62b9d2cddedb6",
+    "releaseNotes":  "Detect save location now starts the game for you, and explains when the game must be installed first."
 }
