@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.215",
-    "releaseDate":  "2026-12-14T04:52:22Z",
+    "version":  "0.3.216",
+    "releaseDate":  "2026-12-14T06:02:27Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.215-windows-x64.zip",
-    "sha256":  "55137e371adacd58616ed3f6174cdac707f319e82a911021fc53c4d965b79160",
-    "releaseNotes":  "Show a progress bar while upgrading or modifying a game."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.216-windows-x64.zip",
+    "sha256":  "cc881049ccd9ffa39c1c2f998be4f201de816c3743925336b7b192b93aba0be9",
+    "releaseNotes":  "Remove directories emptied by a game upgrade."
 }
