@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.216",
-    "releaseDate":  "2026-12-14T06:02:27Z",
+    "version":  "0.3.217",
+    "releaseDate":  "2026-12-15T07:55:23Z",
     "mandatory":  false,
     "packageType":  "patch",
-    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.216-windows-x64.zip",
-    "sha256":  "cc881049ccd9ffa39c1c2f998be4f201de816c3743925336b7b192b93aba0be9",
-    "releaseNotes":  "Remove directories emptied by a game upgrade."
+    "downloadUrl":  "https://github.com/superfoxj/game_station_release/raw/refs/heads/main/game-station-pcwin-0.3.217-windows-x64.zip",
+    "sha256":  "16f6fabd9712fc4c01a4a4078c5b3a533386d3a607586f881a286b067f2d4f1e",
+    "releaseNotes":  "Add resumable downloads and pause, resume, and cancel controls for game installation and upgrade."
 }
